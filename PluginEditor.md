@@ -3,7 +3,7 @@
 Class inheriting from JUCE classes [AudioProcessorEditor](https://docs.juce.com/master/classAudioProcessorEditor.html) and [Timer](https://docs.juce.com/master/classTimer.html). This class handles the GUI of the software.
 
 ## Private attributes
-* Festivalle21AudioProcessor& audioProcessor;
+* [Festivalle21AudioProcessor](https://github.com/ammlyy/festivalle21/wiki/PluginProcessor)& audioProcessor;
 * [ColorWheel](https://github.com/ammlyy/festivalle21/wiki/ColorWheel) colorwheel
 * [juce::Label] portLabel
 * [juce::Label] portInput
