@@ -11,7 +11,9 @@ In this folder you find:
 For the machine learning file, we suggest to download it and load it on Google Colab.
 If you prefer to run it locally, we suggest to create a virtual environment with these lines of prompt commands:
 `py -m venv VENV_NAME
+
 .\VENV_NAME\Scripts\Activate.ps1
+
 pip install -r .\cpac-VENV_NAME\requirements.txt 
 `
 
