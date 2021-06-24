@@ -1,5 +1,7 @@
 Welcome to the festivalle21 wiki!
-If you want to know more about this project:
+If you want to know more about this project, you should read our papers.
+
+If you are interested in the code part, here you can find some details:
 
 * [JUCE], or how we implemented our VST
 * [Python], or how we trained our deep learning model
