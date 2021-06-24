@@ -17,7 +17,7 @@ If you prefer to run it locally, we suggest to create a virtual environment with
 
 `.\VENV_NAME\Scripts\Activate.ps1`
 
-`pip install -r .\cpac-VENV_NAME\requirements.txt `
+`pip install -r .\VENV_NAME\requirements.txt `
 
 
 All the above code was tested in Windows.
