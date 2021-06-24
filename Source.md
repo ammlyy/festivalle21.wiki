@@ -1,1 +1,14 @@
 # Source
+
+## Static files
+* **assets**: png files used for the GUI
+* **models**: trained models exported from the [jupyter notebook](https://github.com/ammlyy/festivalle21/wiki/Python-scripts)
+
+## Classes
+* [ColorWheel]
+* [PluginProcessor]
+* [PluginEditor]
+
+[ColorWheel]: https://github.com/ammlyy/festivalle21/wiki/ColorWheel
+[PluginProcessor]: https://github.com/ammlyy/festivalle21/wiki/PluginProcessor
+[PluginEditor]: https://github.com/ammlyy/festivalle21/wiki/PluginEditor
