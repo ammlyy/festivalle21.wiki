@@ -1,1 +1,21 @@
 # PluginEditor
+
+Class inheriting from JUCE classes [AudioProcessorEditor](https://docs.juce.com/master/classAudioProcessorEditor.html) and [Timer](https://docs.juce.com/master/classTimer.html). This class handles the GUI of the software.
+
+## Private attributes
+* Festivalle21AudioProcessor& audioProcessor;
+* [ColorWheel](https://github.com/ammlyy/festivalle21/wiki/ColorWheel) colorwheel
+* [juce::Label] portLabel
+* [juce::Label] portInput
+* [juce::Label] ipLabel
+* [juce::Label] ipInput
+
+## Public methods
+* Festivalle21AudioProcessorEditor (Festivalle21AudioProcessor&): constructor of the class.
+* ~Festivalle21AudioProcessorEditor(): destructor of the class.
+* void paint (juce::Graphics&): called when there's need to update the GUI.
+* void resized(): called when the application gets resized.
+* void timerCallback(): callback function triggered at a specific frequecy, 60 Hz for our application (see [Timer](https://docs.juce.com/master/classTimer.html))
+
+
+[juce::Label]: https://docs.juce.com/master/classLabel.html
