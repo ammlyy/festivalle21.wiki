@@ -8,8 +8,11 @@ In this folder you find:
 
 
 ## How to setup?
-For the machine learning file, we suggest to download it and load it on Google Colab.
+For the machine learning notebook, we suggest to download it and load it on Google Colab, in order to have access to their GPU's.
+For the training, we rent a machine on Microsoft Azure.
+Raw audio is super heavy, so a lot of RAM is suggested to avoid bottlenecks.
 If you prefer to run it locally, we suggest to create a virtual environment with these lines of prompt commands:
+
 `py -m venv VENV_NAME`
 
 `.\VENV_NAME\Scripts\Activate.ps1`
