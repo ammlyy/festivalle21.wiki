@@ -1,1 +1,3 @@
 # Festivalle21.jucer
+
+Open this file with your [Projucer](https://juce.com/discover/projucer) and make sure to point to the [Frugally-Deep](https://github.com/Dobiasd/frugally-deep) library in the exporters and project settings Header paths, on Win we recommend using the [vcpkg utility](https://github.com/microsoft/vcpkg) following [these steps](https://github.com/microsoft/vcpkg#getting-started) and then pointing to the vcpkg's **include** subdirectory created.
