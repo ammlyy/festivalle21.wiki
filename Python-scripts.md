@@ -1,1 +1,18 @@
 Python scripts
+
+In this folder you find:
+
+* **Music_Emotion_Recognition Network.ipynb** : the script that we used to create, train and export our deep neural network. 
+* **Osc receiver/sender .py** : two simple scripts to check the client/server flux of data using OSC protocol from our VST to external software.
+* **time_measurePy.py**: a script to measure execution time of model predictions. The average value is calculated using the avg.py script.
+
+
+## How to setup?
+For the machine learning file, we suggest to download it and load it on Google Colab.
+If you prefer to run it locally, we suggest to create a virtual environment with these lines of prompt commands:
+`py -m venv VENV_NAME
+.\VENV_NAME\Scripts\Activate.ps1
+pip install -r .\cpac-VENV_NAME\requirements.txt 
+`
+
+All the above code was tested in Windows.
