@@ -17,10 +17,11 @@ If you prefer to run it locally, we suggest to create a virtual environment with
 
 `.\VENV_NAME\Scripts\Activate.ps1`
 
-## How did you convert your .hdf5 model to JSON?
-We used this beautiful library called [frugally-deep](https://github.com/Dobiasd/frugally-deep). You have to clone it inside this folder using the git clone command, and follow their documentation in order to obtain a json file that can be loaded in C++. 
-
 `pip install -r .\VENV_NAME\requirements.txt `
 
 
 All the above code was tested in Windows.
+
+## How did you convert your .hdf5 model to JSON?
+We used this beautiful library called [frugally-deep](https://github.com/Dobiasd/frugally-deep). You have to clone it inside this folder using the git clone command, and follow their documentation in order to obtain a json file that can be loaded in C++. 
+
