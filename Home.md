@@ -3,9 +3,9 @@ If you want to know more about this project, you should read our papers.
 
 If you are interested in the code part, here you can find some details:
 
-* [JUCE], or how we implemented our VST
-* [Python], or how we trained our deep learning model
-* [Madmapper], or how we used OSC to control color lights
+* [JUCE], how we implemented our VST
+* [Python], how we trained our deep learning model
+* [Madmapper], how we used OSC to control color lights
 
 
 
