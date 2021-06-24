@@ -1,8 +1,9 @@
 Welcome to the festivalle21 wiki!
+If you want to know more about this project:
 
-* [python scripts]
-* [madmapper projects]
-* [JUCE project]
+* [Python]
+* [Madmapper]
+* [JUCE]
 
 
 
