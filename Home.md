@@ -1,9 +1,9 @@
 Welcome to the festivalle21 wiki!
 If you want to know more about this project:
 
-* [JUCE]
-* [Python]
-* [Madmapper]
+* [JUCE], or how we implemented our VST
+* [Python], or how we trained our deep learning model
+* [Madmapper], or how we used OSC to control color lights
 
 
 
