@@ -40,4 +40,10 @@ This class handles all the analisys of the audio data, included the prediction o
 * std::vector<float> ryb2RGB(float r, float y, float b): performs the conversion from RYB to RGB and returns (R, G, B)
 * float cubicInterp(float t, float A, float B): performs the cubic interpolation between t, A and B
 
+## Public methods
+
+* std::vector<float> getAV(): returns this->av
+* bool setIP(juce::String ipAddress): sets the IP address where to send OSC information
+* bool setPort(juce::String port): sets at which port of the IP address the OSC information has to be sent
+
 
