@@ -1,5 +1,5 @@
 Welcome to the festivalle21 wiki!
-If you want to know more about this project, you should read our [papers](https://github.com/ammlyy/festivalle21/tree/main/Papers).
+If you want to know more about this project, read our [papers](https://github.com/ammlyy/festivalle21/tree/main/Papers).
 
 If you are interested in the code part, start from here to explore our documentation:
 
