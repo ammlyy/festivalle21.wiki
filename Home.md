@@ -1,7 +1,7 @@
 Welcome to the festivalle21 wiki!
-If you want to know more about this project, read our [papers](https://github.com/ammlyy/festivalle21/tree/main/Papers).
+If you want to understand the research purposes of this project, read our [papers](https://github.com/ammlyy/festivalle21/tree/main/Papers).
 
-If you are interested in the code part, start from here to explore our documentation:
+If you are interested in the code, start from here to explore our documentation:
 
 * [JUCE], how we implemented our VST
 * [Python], how we trained our deep learning model
