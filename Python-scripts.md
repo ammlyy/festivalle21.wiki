@@ -1,5 +1,3 @@
-Python scripts
-
 In this folder you find:
 
 * **[Music_Emotion_Recognition Network.ipynb](https://github.com/ammlyy/festivalle21/blob/main/py/Music_Emotion_Recognition%20Network.ipynb)** : the script that we used to create, train and export our deep neural network. Since it is a jupyter notebook, we added some comments to it to guide you to the process and describe what do the main functions do.
