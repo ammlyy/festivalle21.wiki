@@ -29,6 +29,6 @@ This class handles all the analisys of the audio data, included the prediction o
 * int oscPort: port of oscIpAddress where to send data
 * float avgValence: average valence calculated on COLOR_FREQUENCY buffers. This is the data sent by the sender
 * float avgArousal: average arousal calculated on COLOR_FREQUENCY buffers. This is the data sent by the sender
-* float RYB_COLORS[8][3]
+* float RYB_COLORS[8][3]: RGB values of the cube vertexes used for the cubic interpolation in the RYB to RGB conversion
 
 
