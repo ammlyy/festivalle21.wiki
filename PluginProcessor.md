@@ -8,7 +8,7 @@ This class handles all the analisys of the audio data, included the prediction o
 * BUFFER_SIZE 22050: 500 ms at 44.1kHz
 * COLOR_FREQUENCY 4: number of 500ms windows analyzed before sending a color change (2seconds)
 * SCENE_SELECTOR 20: number of 500ms windows analyzed before sending a Scene triger (10seconds)
-* MEASURE_TIME 0: the definition of this constannt is found commented (row 20) in the plugin. Decommenting it will add a behaviour to the software: it will measure the time it makes to predict each buffers' valence and arousal, outputting the results in milliseconds in a file called *timing measure.txt*
+* MEASURE_TIME 0: the definition of this constant is found commented (row 20) in the plugin. Decommenting it will add a behaviour to the software: it will measure the time it makes to predict each buffers' valence and arousal, outputting the results in milliseconds in a file called *timing measure.txt*
 * SCALING_FACTOR 3: scale factor on valence and arousal
 
 ## Private attributes
