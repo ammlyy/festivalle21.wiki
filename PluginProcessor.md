@@ -31,4 +31,13 @@ This class handles all the analisys of the audio data, included the prediction o
 * float avgArousal: average arousal calculated on COLOR_FREQUENCY buffers. This is the data sent by the sender
 * float RYB_COLORS[8][3]: RGB values of the cube vertexes used for the cubic interpolation in the RYB to RGB conversion
 
+## Private methods
+
+* std::vector<float> predictAV(juce::AudioBuffer<float> buffer): Predicts and returns valence and arousal of the buffer 
+* std::vector<float> calculateRGB(float valence, float arousal): Calculates and returns the (R,G,B) values corresponding to the given valence and arousal
+* void averageAV(std::vector<std::vector<float>>): averages the valences and arousals given as arguments and stores them in this->avgValence and this->avgArousal
+* void connectToOsc(): enstablish an OSC connection on this->oscIpAddress and this->oscPort and sets this->connected to true/false if succeeds/fails
+* std::vector<float> ryb2RGB(float r, float y, float b): performs the conversion from RYB to RGB and returns (R, G, B)
+* float cubicInterp(float t, float A, float B): performs the cubic interpolation between t, A and B
+
 
