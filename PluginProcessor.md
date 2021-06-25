@@ -1,1 +1,3 @@
 # PluginProcessor
+
+This class handles all the analisys of the audio data, included the prediction of the neural network, and the transmission of the results via [OSC protocol](https://en.wikipedia.org/wiki/Open_Sound_Control). It inherits from JUCE's [AudioProcessor](https://docs.juce.com/master/classAudioProcessor.html) class. We describe in detail all the methods and properties defined by us. For further insights on methods and properties derived from the JUCE framework see their [docs](https://docs.juce.com/master/index.html). 
