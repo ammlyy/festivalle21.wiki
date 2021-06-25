@@ -1,9 +1,9 @@
 # ColorWheel
-Class that extends the Component class of JUCE graphics. It is responsible of the color wheel drawing, its axis and the rendering of the predicted AV values onto the 2-D plane.
+Class that extends the [Component class](https://docs.juce.com/master/classComponent.html) of JUCE GUI. It is responsible of the color wheel drawing, its axis and the rendering of the predicted AV values onto the 2-D plane.
 
 ## Private attribute
 
-* juce::Image wheelImage: image class containing a binary version of the .png image representing the color mapping.
+* [Image](https://docs.juce.com/master/classImage.html) wheelImage: image class containing a binary version of the .png image representing the color mapping.
 * std::vector<float> av: pair of values to maintain an internal representation of the current valence-arousal values.
 
 ## Public methods
