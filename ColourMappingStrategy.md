@@ -1,0 +1,1 @@
+# ColourMappingStrategy class
