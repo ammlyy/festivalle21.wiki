@@ -7,8 +7,7 @@ Virtual class frow which new analisys strategies can be inherited.
 * std::vector<float> getData(): returns this->data
 
 ## Public Methods
-* virtual void processBuffer(juce::AudioBuffer<float>& buffer, int totalNumInputChannels, juce::OSCSender* sender): virtual method to be overriden to implement new strategies
-Arguments:
+* virtual void processBuffer(juce::AudioBuffer<float>& buffer, int totalNumInputChannels, juce::OSCSender* sender): virtual method to be overriden to implement new strategies.
    * buffer: incoming audio stream
    * totalNumInputChannels: number of channels of the incoming audio stream(e.g. 1 if mono, 2 if stereo)
    * sender: object to send OSC data
