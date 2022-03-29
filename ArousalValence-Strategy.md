@@ -1,4 +1,5 @@
 # ArousalValence Strategy
+Strategy calculating arousal and valence values of the incoming audio stream and sending them through OSC.
 
 ## Private attributes
 
