@@ -8,8 +8,9 @@
 * [ColorWheel]
 * [PluginProcessor]
 * [PluginEditor]
+* [Strategy]
 
 [ColorWheel]: https://github.com/ammlyy/festivalle21/wiki/ColorWheel
 [PluginProcessor]: https://github.com/ammlyy/festivalle21/wiki/PluginProcessor
 [PluginEditor]: https://github.com/ammlyy/festivalle21/wiki/PluginEditor
-[Strategy](https://github.com/ammlyy/festivalle21/wiki/Strategy)
+[Strategy]: https://github.com/ammlyy/festivalle21/wiki/Strategy
