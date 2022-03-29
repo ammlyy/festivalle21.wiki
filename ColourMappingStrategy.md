@@ -1,4 +1,5 @@
 # ColourMappingStrategy class
+Strategy mapping emotivity of the incoming audio stream to a colour and sending RGB values through OSC.
 
 ## Private attributes
 
