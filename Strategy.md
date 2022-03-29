@@ -12,3 +12,7 @@ Virtual class frow which new analisys strategies can be inherited.
 ## Protected Attributes
 * std::vector<juce::String> addresses: where to send OSC data
 * std::vector<float> data: OSC data to send
+
+## Existing subclasses
+* [ColourMappingStrategy](https://github.com/ammlyy/festivalle21/wiki/ColourMappingStrategy): strategy mapping emotivity of the incoming audio stream to a colour and sending RGB values through OSC.
+* [ArousalValenceStrategy](https://github.com/ammlyy/festivalle21/wiki/ArousalValenceStrategy): strategy calculating arousal and valence values of the incoming audio stream and sending them through OSC.
