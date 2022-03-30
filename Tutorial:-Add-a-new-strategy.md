@@ -7,4 +7,4 @@ Let's start by adding a new component class from the projucer: we are gonna sele
   <img src="https://github.com/Neuralight-Experience/OSC_toolkit/blob/main/tutorial_images/add_class.png" width="50%"//>
 </p>
 
-Repeat the same procedure this time choosing "**Add new cpp & header file**". Give it a name coherent with the canvas and save it. We are gonna call it *TutorialStrategy*. This class is gonna contain the strategy you want to implement for the software.
+Repeat the same procedure this time choosing "**Add new cpp & header file**" after selecting the "**strategies**" folder. Give it a name coherent with the canvas and save it. We are gonna call it *TutorialStrategy*. This class is gonna contain the strategy you want to implement for the software.
