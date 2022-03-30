@@ -1,5 +1,5 @@
 # Canvas
-GUI modules for user interaction with the application. Each strategy has its custom interface:
+GUI modules for user interaction with the application. Each strategy Class has its canvas which extends the [Component class](https://docs.juce.com/master/classComponent.html) of JUCE GUI:
 * [ArousalValenceCanvas](https://github.com/ammlyy/festivalle21/wiki/ArousalValenceCanvas)
 * [ColourMappingCanvas](https://github.com/ammlyy/festivalle21/wiki/ColourMappingCanvas)
 
