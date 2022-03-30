@@ -4,7 +4,6 @@ Class inheriting from JUCE classes [AudioProcessorEditor](https://docs.juce.com/
 
 ## Private attributes
 * [Festivalle21AudioProcessor](https://github.com/ammlyy/festivalle21/wiki/PluginProcessor)& audioProcessor;
-* [ColorWheel](https://github.com/ammlyy/festivalle21/wiki/ColorWheel) colorwheel
 * [juce::Label] portLabel
 * [juce::Label] portInput
 * [juce::Label] ipLabel
