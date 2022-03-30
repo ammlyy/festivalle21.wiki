@@ -11,7 +11,7 @@ Repeat the same procedure this time choosing "**Add new cpp & header file**" aft
 
 ### 2: Canvas implementation
 
-Lets start from adding a new parameter to the audioTreestate wich will enable or disable the OSC messages. Go to the "**PluginProcessor**" and add an audioParameterBool to the treestate. We'll name ours "*enableSend*".
+Lets start from adding a new parameter to the audioTreestate wich will enable or disable the OSC messages. Go to the [**PluginProcessor**](https://github.com/ammlyy/festivalle21/wiki/PluginProcessor) and add an audioParameterBool to the treestate. We'll name ours "*enableSend*".
 
 <p>
   <img src="https://github.com/Neuralight-Experience/OSC_toolkit/blob/main/tutorial_images/treestate_add_parameter.PNG" width="90%"//>
