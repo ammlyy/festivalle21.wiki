@@ -1,0 +1,10 @@
+# Step-by-step guide to add custom strategies to the software
+
+### 1: Adding the new objects 
+Let's start by adding a new component class from the projucer: we are gonna select the "**GUI**" folder, then click on the "**+**" icon at the bottom right of the file explorer and select "**Add new component class**" (you can decide whether to split between cpp and header file or not). Give it a custom name, we are gonna name it *TutorialStrategyCanvas*, and save it. This is gonna be the class that will generate the GUI for the strategy.
+
+<p>
+  <img src="https://github.com/Neuralight-Experience/OSC_toolkit/blob/main/tutorial_images/add_class.png" width="50%"//>
+</p>
+
+Repeat the same procedure this time choosing "**Add new cpp & header file**". Give it a name coherent with the canvas and save it. We are gonna call it *TutorialStrategy*. This class is gonna contain the strategy you want to implement for the software.
