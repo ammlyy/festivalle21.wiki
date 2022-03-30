@@ -5,3 +5,7 @@
 </p>
 
 The interface shows the color circle with a point corresponding to the color that will be sent through OSC. 
+
+## Private attributes
+
+* [ColorWheel](https://github.com/ammlyy/festivalle21/wiki/ColorWheel): colorwheel class
