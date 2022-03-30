@@ -21,6 +21,9 @@ This class handles all the analisys of the audio data, included the prediction o
 * bool connected: true if the OSC port is valid, false otherwise
 * juce::String oscIpAddress: IP address where to connect the sender
 * int oscPort: port of oscIpAddress where to send data
+* ArousalValenceStrategy* AVStrategy: pointer to [ArousalValenceStrategy](https://github.com/ammlyy/festivalle21/wiki/ArousalValence-Strategy)
+* ColourMappingStrategy* CMStrategy: pointer to [ColourMappingStrategy](https://github.com/ammlyy/festivalle21/wiki/ColourMappingStrategy)
+* Strategy* analisysStrategy: pointer to the currently active strategy
 
 ## Private methods
 
