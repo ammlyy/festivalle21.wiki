@@ -17,18 +17,37 @@ Lets start from adding a new parameter to the audioTreestate wich will enable or
   <img src="https://github.com/Neuralight-Experience/OSC_toolkit/blob/main/tutorial_images/treestate_add_parameter.PNG" width="90%"//>
 </p>
 
-Now go to the **TutorialStrategyCanvas** header and add a treestate pointer to the constructor arguments along with a private toggle button and a private treestate button attachment, which we'll name *enableSend* and *enableSendAttachment*.
+Now go to the **TutorialStrategyCanvas** header, add a treestate pointer and a rectangle to the constructor arguments along with a toggle button and a treestate button attachment as private attributes, which we'll name *enableSend* and *enableSendAttachment*. The rectangle in the constructor arguments will be the area occupied by the canvas.
 
 <p>
   <img src="https://github.com/Neuralight-Experience/OSC_toolkit/blob/main/tutorial_images/tutorial_strategy_canvas_header.PNG" width="90%"//>
 </p>
 
-Done this head over to the **TutorialStrategyCanvas** cpp file, attach the button to the treestate and make it visible.
+Done this head over to the **TutorialStrategyCanvas** cpp file and in the constructor set the bounds of the canvas and attach the button to the treestate and make it visible.
 
 <p>
   <img src="https://github.com/Neuralight-Experience/OSC_toolkit/blob/main/tutorial_images/tutorial_strategy_canvas_constructor.PNG" width="90%"//>
 </p>
 
+Now head over to [PluginEditor](https://github.com/ammlyy/festivalle21/wiki/PluginEditor)'s header and include **TutorialStrategyCanvas**,
+
+<p>
+  <img src="https://github.com/Neuralight-Experience/OSC_toolkit/blob/main/tutorial_images/include_tutorial_editor.PNG" width="90%"//>
+</p>
+
+Done this head over to the [PluginEditor](https://github.com/ammlyy/festivalle21/wiki/PluginEditor)'s cpp file and add an item to the strategy selector object.
+
+<p>
+  <img src="https://github.com/Neuralight-Experience/OSC_toolkit/blob/main/tutorial_images/add_strategy_selector.PNG" width="90%"//>
+</p>
+
+Now you are ready to add the new canvas in the [PluginEditor](https://github.com/ammlyy/festivalle21/wiki/PluginEditor)'s strategySelectionChanged method, by adding a new case to the switch (*note that the integer here is the integer you set in the strategySelector minus 1, as a design choice of juce programmers we can't do nothing about).
+
+<p>
+  <img src="https://github.com/Neuralight-Experience/OSC_toolkit/blob/main/tutorial_images/strategy_selection_changed.PNG" width="90%"//>
+</p>
+
+You can now run the plugin and see the new canvas get displayed when you select "**Tutorial**" in the bottom combobox.
 
 
 
