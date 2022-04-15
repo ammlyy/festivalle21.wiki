@@ -1,5 +1,7 @@
 # Step-by-step guide to add custom strategies to the software
 
+In this tutorial we are gonna implement a new simple custom strategy that is gonna send via OSC the peak intensity of the audio input when a checkbox is ticked on the GUI.
+
 ### 1: Adding the new objects 
 Let's start by adding a new component class from the projucer: we are gonna select the "**GUI**" folder, then click on the "**+**" icon at the bottom right of the file explorer and select "**Add new component class**" (you can decide whether to split between cpp and header file or not). Give it a custom name, we are gonna name it *TutorialStrategyCanvas*, and save it. This is gonna be the class that will generate the GUI for the strategy.
 
