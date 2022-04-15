@@ -78,3 +78,9 @@ inside the switch. Inside create your new strategy and assign it to the analisys
 <p>
   <img src="https://github.com/Neuralight-Experience/OSC_toolkit/blob/main/tutorial_images/PluginProcessor_changeStrategy.PNG" width="90%"//>
 </p>
+
+All done! The new strategy is implemented! Build your plugin and use it as you wish. You can check wether the OSC messages are being streamed correctly using the osc_receiver.py script found in the [python scripts](https://github.com/ammlyy/festivalle21/wiki/Python-scripts). Thanks for completing the tutorial! Don't forget to make a pull request to this repository if you believe your new awesome strategy is worth sharing!
+
+Cheers,
+
+*The Neuralight team*
