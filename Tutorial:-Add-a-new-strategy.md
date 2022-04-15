@@ -52,8 +52,16 @@ You can now run the plugin and see the new canvas get displayed when you select 
 
 
 ### 3: Strategy implementation
-Head now over to your strategy class (the equivalent of our *TutorialStrategy*). Make it a subclass of the **strategy class** and make sure to override the **processBuffer** method.
+Head now over to your strategy class (the equivalent of our *TutorialStrategy*). Make it a subclass of the **strategy class** and make sure to override the **processBuffer** method. Since we want to get user inputs from the GUI, we are gonna take an audioTreeState pointer as argument in the constructor and declare another one as private attribute.
 
 <p>
   <img src="https://github.com/Neuralight-Experience/OSC_toolkit/blob/main/tutorial_images/tutorial_strategy_header.PNG" width="90%"//>
 </p>
+
+After a proper inizialization in the constructor we are ready to implement our strategy, that will stream via OSC the maximum intensity of the incoming audio buffer if the checkbox we created on the GUI is ticked.
+
+<p>
+  <img src="https://github.com/Neuralight-Experience/OSC_toolkit/blob/main/tutorial_images/tutorial_strategy_implementation.PNG" width="90%"//>
+</p>
+
+OSC messages will be streamed at the "juce/Tutorial" address on the port selected on the GUI.
