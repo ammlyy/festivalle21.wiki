@@ -65,3 +65,16 @@ After a proper inizialization in the constructor we are ready to implement our s
 </p>
 
 OSC messages will be streamed at the "juce/Tutorial" address on the port selected on the GUI.
+
+All is left to do is to make the plugin use the new strategy. Let's start by importing it in the [**PluginProcessor**](https://github.com/ammlyy/festivalle21/wiki/PluginProcessor):
+
+<p>
+  <img src="https://github.com/Neuralight-Experience/OSC_toolkit/blob/main/tutorial_images/PluginProcessor_include.PNG" width="90%"//>
+</p>
+
+Now head over to [**PluginProcessor**](https://github.com/ammlyy/festivalle21/wiki/PluginProcessor)'s changeStrategy method and add a new case 
+inside the switch. Inside create your new strategy and assign it to the analisysStrategy attribute.
+
+<p>
+  <img src="https://github.com/Neuralight-Experience/OSC_toolkit/blob/main/tutorial_images/PluginProcessor_changeStrategy.PNG" width="90%"//>
+</p>
