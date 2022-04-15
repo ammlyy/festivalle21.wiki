@@ -33,5 +33,6 @@ This class handles all the analisys of the audio data, included the prediction o
 
 * bool setIP(juce::String ipAddress): sets the IP address where to send OSC information
 * bool setPort(juce::String port): sets at which port of the IP address the OSC information has to be sent
+* Strategy* getStrategy(): returns this->analisysStrateggy
 
 
