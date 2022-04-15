@@ -52,7 +52,7 @@ You can now run the plugin and see the new canvas get displayed when you select 
 
 
 ### 3: Strategy implementation
-Open now the project in your chose IDE and go to your strategy class (the equivalent of our *TutorialStrategy*). Make it a subclass of the **strategy class** and make sure to override the **processBuffer** method.
+Head now over to your strategy class (the equivalent of our *TutorialStrategy*). Make it a subclass of the **strategy class** and make sure to override the **processBuffer** method.
 
 <p>
   <img src="https://github.com/Neuralight-Experience/OSC_toolkit/blob/main/tutorial_images/tutorial_strategy_header.PNG" width="90%"//>
