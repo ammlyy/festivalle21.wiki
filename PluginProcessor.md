@@ -33,6 +33,9 @@ This class handles all the analisys of the audio data, included the prediction o
 
 * bool setIP(juce::String ipAddress): sets the IP address where to send OSC information
 * bool setPort(juce::String port): sets at which port of the IP address the OSC information has to be sent
-* [Strategy](https://github.com/ammlyy/festivalle21/wiki/Strategy)* getStrategy(): returns this->analisysStrateggy
+* [Strategy](https://github.com/ammlyy/festivalle21/wiki/Strategy)* getStrategy(): returns this->analisysStrategy
+* void changeStrategy(int strat): change the VST strategy
+
+
 
 
