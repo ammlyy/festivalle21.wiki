@@ -1,6 +1,8 @@
 # Strategy class
 Virtual class frow which new analisys strategies can be inherited.
 
+**[Tutorial: add a new custom strategy](https://github.com/ammlyy/festivalle21/wiki/Tutorial:-Add-a-new-strategy)**
+
 ## Public Attributes
 
 * std::vector<juce::String> getAddresses(): returns this->addresses 
