@@ -1,5 +1,5 @@
-Welcome to the festivalle21 wiki!
-If you want to understand the research purposes of this project, read our [papers](https://github.com/ammlyy/festivalle21/tree/main/Papers).
+Welcome to the OSC-toolkit wiki!
+If you want to understand the architecture we developed fo Festivalle 2021, read our [papers](https://github.com/ammlyy/festivalle21/tree/main/Papers).
 
 If you are interested in the code, start from here to explore our documentation:
 
