@@ -21,4 +21,15 @@ Virtual class frow which new analisys strategies can be inherited.
 
 ## Existing subclasses
 * [ColourMappingStrategy](https://github.com/ammlyy/festivalle21/wiki/ColourMappingStrategy): strategy mapping emotivity of the incoming audio stream to a colour and sending RGB values through OSC.
+
+   OSC messages will be streamed at addresses:
+
+       "juce/RGB/R" red amount
+       "juce/RGB/G" green amount
+       "juce/RGB/B" blue amount
 * [ArousalValenceStrategy](https://github.com/ammlyy/festivalle21/wiki/ArousalValenceStrategy): strategy calculating arousal and valence values of the incoming audio stream and sending them through OSC.
+
+    OSC messages will be streamed at addresses:
+
+       "juce/AV/A" arousal value
+       "juce/AV/V" valence value
