@@ -1,4 +1,7 @@
 Welcome to the OSC-toolkit wiki!
+
+Check the [tutorial on how to add new strategies](https://github.com/ammlyy/festivalle21/wiki/Tutorial:-Add-a-new-strategy) to start implementing your own analisys strategies.
+
 If you want to understand the architecture we developed fo Festivalle 2021, read our [papers](https://github.com/ammlyy/festivalle21/tree/main/Papers).
 
 If you are interested in the code, start from here to explore our documentation:
